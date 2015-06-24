@@ -11,7 +11,7 @@
  * **Daily Functioning Questionnaires**
  * **Novel Approaches**
 
-#### What others are doing to assess cognition
+#### Applications
  * **Academia**
  * **Clinical Trials**
  * **Industry**
