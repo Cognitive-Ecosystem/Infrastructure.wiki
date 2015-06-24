@@ -1,4 +1,4 @@
-#### Welcome to a 'Federated Approach to Designing Devices' wiki! &nbsp;<img src="http://cindy.informatik.uni-bremen.de/cosy/staff/bhatt/designspace/edra45/assets/img/cog-icon" width="30" height="30" />
+#### Welcome to a 'Federated Approach to Designing Devices' wiki! &nbsp;<img src="http://cindy.informatik.uni-bremen.de/cosy/staff/bhatt/designspace/edra45/assets/img/cog-icon" width="40" height="40" />
 
 The purpose of this wiki is to act as a resource of knowledge and methods from academia and industry for assessing cognition in aging and preclinical dementia populations.
 
