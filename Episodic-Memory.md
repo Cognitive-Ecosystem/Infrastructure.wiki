@@ -2,17 +2,16 @@
 
 
 
-**Methods of Assessment:** 
+**Methods of Assessment:** will populate.
   - Neuropsychological batteries. will add table here. [[Link Text|WikiLink]]
-  - Structured tasks. will add table here
-  - Novel Approaches.  
+  - Structured tasks. 
+  - Novel Approaches. 
   
 
-**Effects in Dementia Subtypes:** will populate.
- - Preclinical stages [[Link Text|WikiLink]]
+**Effects in Dementia Subtypes:** 
+ - Preclinical stages. will populate.
  - Alzheimer's Disease
  - Parkinson's Disease etc.
 
 
 **References**
-
