@@ -1,8 +1,7 @@
 # Table of Contents
 #### Cognitive Domains 
-* **Memory**
- - Episodic 
- - Semantic
+* ** Episodic Memory**
+* ** Semantic Memory**
 * **Executive Function**
  - Attention
  - Planning
@@ -33,5 +32,4 @@
  * **Clinical Trials**
  * **Industry**
  * **Companies**
-
 
