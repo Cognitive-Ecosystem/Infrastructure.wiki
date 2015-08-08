@@ -12,7 +12,7 @@
 * **Spatial Navigation & Perspective-taking**
 
 #### Dementia Subtypes
- * [**Preclinical Stages**]()
+ * [**Preclinical Alzheimer's Disease**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Preclinical-Alzheimer's-Disease)
  * **Alzheimer's Disease**
  * **Vascular Dementia**
  * **Parkinson's Disease**
