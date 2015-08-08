@@ -22,7 +22,7 @@
 
 #### Methods of Assessment
 ##### Traditional Approaches
- * **Neuropsychological Batteries**
+ * **Neuropsychological Tests**
   - [California Verbal Learning Test](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/California-Verbal-Learning-Test)
  * **Structured Tasks**
  * **Clinical Screening Tools**
