@@ -22,6 +22,7 @@
 
 #### Methods of Assessment
  * **Neuropsychological Batteries**
+ * **Structured Tasks**
  * **Clinical Screening Tools**
  * **Daily Functioning Questionnaires**
  * **Novel Approaches**
