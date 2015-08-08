@@ -38,5 +38,5 @@
 
 #### Applications
  * **Academia**
- * **Clinical Trials**
+ * [**Clinical Trials**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Clinical-Trials)
  * **Industry**
