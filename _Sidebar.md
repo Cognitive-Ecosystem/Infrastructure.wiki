@@ -1,8 +1,8 @@
 # Table of Contents
 #### Cognitive Domains 
 * **Memory**
- * [**Episodic**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Episodic-Memory)
- * **Semantic**
+ * [Episodic](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Episodic-Memory)
+ * Semantic
 * **Executive Function**
  - Attention
  - Planning
