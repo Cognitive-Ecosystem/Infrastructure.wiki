@@ -1,15 +1,17 @@
 # Table of Contents
 #### Cognitive Domains 
-* [**Episodic Memory**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Episodic-Memory)
-* **Semantic Memory**
+* **Memory**
+ * [**Episodic**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Episodic-Memory)
+ * **Semantic**
 * **Executive Function**
  - Attention
  - Planning
  - Working Memory
  - Inhibitory Control
  - Cognitive Flexibility
-* **Visuospatial Processing**
 * **Spatial Navigation & Perspective-taking**
+* **Visuospatial Processing**
+
 
 #### Dementia Subtypes
  * [**Preclinical Alzheimer's Disease**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Preclinical-Alzheimer's-Disease)
@@ -30,9 +32,11 @@
 
 ##### Novel Approaches
  * [**Smart Technology**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Smart-Technology)
+  - PEAK
+  - Lumosity 
+  - etc.
 
 #### Applications
  * **Academia**
  * **Clinical Trials**
  * **Industry**
- * **Companies**
