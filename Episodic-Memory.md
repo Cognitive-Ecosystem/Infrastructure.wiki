@@ -3,7 +3,7 @@
 
 
 **Methods of Assessment:** will populate.
-  - Neuropsychological batteries. will add table here. [[Link Text|WikiLink]]
+  - Neuropsychological batteries. will add table here and create hyperlinks.
   - Structured tasks. 
   - Novel Approaches. 
   
