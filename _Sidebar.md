@@ -12,6 +12,14 @@
 * **Visuospatial Processing**
 * **Spatial Navigation & Perspective-taking**
 
+#### Dementia Types
+ * **Alzheimer's Disease**
+ * **Vascular Dementia**
+ * **Parkinson's Disease**
+ * **Fronto-temporal Dementia**
+ * **Huntington's Disease**
+ * **Other less common forms**
+
 #### Methods of Assessment
  * **Neuropsychological Batteries**
  * **Clinical Screening Tools**
@@ -26,11 +34,4 @@
  * **Industry**
  * **Companies**
 
-#### Dementia Types
- * **Alzheimer's Disease**
- * **Vascular Dementia**
- * **Parkinson's Disease**
- * **Fronto-temporal Dementia**
- * **Huntington's Disease**
- * **Other less common forms**
 
