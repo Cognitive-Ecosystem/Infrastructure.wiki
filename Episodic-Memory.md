@@ -4,8 +4,9 @@
 
 **Types of Assessment:** 
   - Neuropsychological batteries. will add table here. [[Link Text|WikiLink]]
+  - Structured tasks. will add table here
+  - Novel Approaches.  
   
-
 
 **Effects in Dementia:** will populate.
  - Preclinical stages [[Link Text|WikiLink]]
