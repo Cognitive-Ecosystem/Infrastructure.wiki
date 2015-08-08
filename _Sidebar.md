@@ -11,7 +11,7 @@
 * **Visuospatial Processing**
 * **Spatial Navigation & Perspective-taking**
 
-#### Dementia Types
+#### Dementia Subtypes
  * [**Preclinical Stages**]()
  * **Alzheimer's Disease**
  * **Vascular Dementia**
