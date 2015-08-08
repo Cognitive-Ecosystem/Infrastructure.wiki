@@ -1,6 +1,7 @@
 # Table of Contents
 #### Cognitive Domains 
 * **Memory**
+* *** Episodic Memory ***
 * **Executive Function**
 * **Visuospatial Processing**
 * **Spatial Navigation**
