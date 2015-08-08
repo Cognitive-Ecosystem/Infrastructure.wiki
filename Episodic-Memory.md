@@ -2,7 +2,7 @@
 
 
 
-**Types of Assessment:** 
+**Methods of Assessment:** 
   - Neuropsychological batteries. will add table here. [[Link Text|WikiLink]]
   - Structured tasks. will add table here
   - Novel Approaches.  
