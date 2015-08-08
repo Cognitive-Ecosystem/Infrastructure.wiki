@@ -29,8 +29,7 @@
  * **Daily Functioning Questionnaires**
 
 ##### Novel Approaches
-  - Smartphone apps
-  - Passive measures via remote sensors
+ * **Smart technology**
 
 #### Applications
  * **Academia**
