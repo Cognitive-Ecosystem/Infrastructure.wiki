@@ -21,12 +21,14 @@
  * **Other less common forms**
 
 #### Methods of Assessment
+##### Traditional Approaches
  * **Neuropsychological Batteries**
   - [California Verbal Learning Test](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/California-Verbal-Learning-Test)
  * **Structured Tasks**
  * **Clinical Screening Tools**
  * **Daily Functioning Questionnaires**
- * **Novel Approaches**
+
+##### Novel Approaches
   - Smartphone apps
   - Passive measures via remote sensors
 
