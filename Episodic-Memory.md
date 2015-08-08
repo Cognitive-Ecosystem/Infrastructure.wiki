@@ -9,7 +9,7 @@
   
 
 **Effects in Dementia Subtypes:** 
- - Preclinical stages. *Jess will populate.*
+ - Preclinical stages of Alzheimer's Disease. *Jess will populate.*
  - Alzheimer's Disease
  - Parkinson's Disease etc.
 
