@@ -22,6 +22,7 @@
 
 #### Methods of Assessment
  * **Neuropsychological Batteries**
+  - California Verbal Learning Test
  * **Structured Tasks**
  * **Clinical Screening Tools**
  * **Daily Functioning Questionnaires**
