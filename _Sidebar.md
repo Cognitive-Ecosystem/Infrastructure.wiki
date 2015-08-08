@@ -12,6 +12,7 @@
 * **Spatial Navigation & Perspective-taking**
 
 #### Dementia Types
+ * [**Preclinical Stages**]()
  * **Alzheimer's Disease**
  * **Vascular Dementia**
  * **Parkinson's Disease**
