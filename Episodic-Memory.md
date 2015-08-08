@@ -1,8 +1,14 @@
-Definition:
+> **Definition:** Episodic Memory is a subtype of declarative memory, that refers to the encoding, consolidation and retrieval of events within a spatial and temporal context – the so-called “what”, “when” and “where”of an episode (Tulving, 1972). Multiple lines of evidence from normal subjects, amnesic patients, and experimental animals point to the medial temporal lobes, and specifically the hippocampus, as playing a central role in episodic memory processes, with connections to multiple cortical and subcortical regions that support this system (Squire, 1992, 1998).
 
 
 
-Types of Assessment:
+>**Types of Assessment:**
 
+
+
+>**Effects in Dementia-types:**
+
+
+>**References**
 
 
