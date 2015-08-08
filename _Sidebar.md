@@ -9,7 +9,7 @@
  - Working Memory
  - Inhibitory Control
  - Cognitive Flexibility
-* **Spatial Navigation & Perspective-taking**
+* **Spatial Navigation & Perspective-Taking**
 * **Visuospatial Processing**
 
 
