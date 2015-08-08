@@ -29,7 +29,7 @@
  * **Daily Functioning Questionnaires**
 
 ##### Novel Approaches
- * **Smart technology**
+ * [**Smart Technology**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Smart-Technology)
 
 #### Applications
  * **Academia**
