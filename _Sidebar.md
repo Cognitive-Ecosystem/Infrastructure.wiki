@@ -1,20 +1,36 @@
 # Table of Contents
 #### Cognitive Domains 
 * **Memory**
-* *** Episodic Memory ***
+ - Episodic 
+ - Semantic
 * **Executive Function**
+ - Attention
+ - Planning
+ - Working Memory
+ - Inhibitory Control
+ - Cognitive Flexibility
 * **Visuospatial Processing**
-* **Spatial Navigation**
+* **Spatial Navigation & Perspective-taking**
 
 #### Methods of Assessment
  * **Neuropsychological Batteries**
  * **Clinical Screening Tools**
  * **Daily Functioning Questionnaires**
  * **Novel Approaches**
+  - Smartphone apps
+  - Passive measures via remote sensors
 
 #### Applications
  * **Academia**
  * **Clinical Trials**
  * **Industry**
- * **Independent Companies**
+ * **Companies**
+
+#### Dementia Types
+ * **Alzheimer's Disease**
+ * **Vascular Dementia**
+ * **Parkinson's Disease**
+ * **Fronto-temporal Dementia**
+ * **Huntington's Disease**
+ * **Other less common forms**
 
