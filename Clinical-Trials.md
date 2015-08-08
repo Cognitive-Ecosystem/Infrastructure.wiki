@@ -6,4 +6,4 @@
 
  * Cognitive Methods of Assessment:
 
-etc. (Jess will fill out)
+*Jess will fill out other dementia headings*
