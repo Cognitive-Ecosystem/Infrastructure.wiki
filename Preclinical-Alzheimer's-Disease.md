@@ -1,7 +1,7 @@
-**Current Definition of Stages:** will populate.
+**Current Definition of Stages:** *Jess will populate.*
 
 
-**Episodic Memory Decline in Preclinical AD:** will populate.
+**Episodic Memory Decline in Preclinical AD:** *Jess will populate.*
 
 
 **Semantic Memory Decline in Preclinical AD:**
