@@ -1,9 +1,11 @@
-**Possibilities for cognitive assessments:** *Jess will populate*
+**Cognitive Domains Assessed:** *Jess will populate with hyperlinks*
+
+
+**Types of measures:** *Jess will populate*
 
 
 **Companies:** *Jess will populate with hyperlinks*
 
 
-**Cognitive Domains Assessed:** *Jess will populate with hyperlinks*
 
 
