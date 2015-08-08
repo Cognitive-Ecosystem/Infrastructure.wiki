@@ -8,7 +8,7 @@
   - Novel Approaches.  
   
 
-**Effects in Dementia:** will populate.
+**Effects in Dementia Subtypes:** will populate.
  - Preclinical stages [[Link Text|WikiLink]]
  - Alzheimer's Disease
  - Parkinson's Disease etc.
