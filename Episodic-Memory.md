@@ -10,11 +10,17 @@
 | [California Verbal Learning Test](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/California-Verbal-Learning-Test)  | Assessment of verbal episodic learning & memory that incorporates both immediate and delayed, free and cued recall  for a series of word lists. | CVLT         |
 | East Boston Story                | Assessment of immediate verbal episodic memory free recall of a story.                                                                          | EBS          |
 | NIH Picture Sequence Memory Task | Assessment of visual episodic memory of a sequence of pictures that vary in length, immediately or across a delay                               | BVRT         |
- 
+
+** Structured Tasks: **
+** Novel Approaches: **
 
 **Effects in Dementia Subtypes:** 
 
 **Preclinical stages of Alzheimer's Disease (AD):** Multiple longitudinal studies report episodic memory as one of the the earliest cognitive domains to show decline in preclinical stages of AD (e.g. Bilgel et al., 2014; Grober et al., 2008; Storandt et al., 2009; Wilson et al., 2011), also supported by recent meta-analyses (Backman et al., 2005; Hedden et al., 2013). This is expected given that the medial temporal lobe, which plays a significant role in processing this type of memory, is one of the earliest brain regions to accumulate AD neuropathology (e.g. Nelson et al., 2012).
+
+** Alzheimer's Disease:**
+** Parkinson's Disease:**
+
  
 
 
@@ -27,6 +33,8 @@ Bäckman L, Jones S, Berger AK, Laukka EJ, Small BJ (2005) Cognitive impairment 
 Grober E, Hall CB, Lipton RB, Zonderman AB, Resnick SM, Kawas C (2008) Memory impairment, executive dysfunction, and intellectual decline in preclinical Alzheimer's disease. J Int Neuropsychol Soc 14:266-278.
 
 Hedden T, Oh H, Younger AP, Patel TA (2013) Meta-analysis of amyloid-cognition relations in cognitively normal older adults. In: Neurology, pp 1341-1348. 
+
+Nelson PT et al. (2012) Correlation of Alzheimer disease neuropathologic changes with cognitive status: a review of the literature. J Neuropathol Exp Neurol 71:362-381.
 
 Storandt M, Mintun MA, Head D, Morris JC (2009) Cognitive decline and brain volume loss as signatures of cerebral amyloid-beta peptide deposition identified with Pittsburgh compound B: cognitive decline associated with Abeta deposition. Arch Neurol 66:1476-1481.
 
