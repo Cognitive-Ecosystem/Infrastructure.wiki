@@ -1,11 +1,11 @@
-**Overview of domains assessed:** *Jess will populate.*
+**Domains assessed:** Verbal episodic memory
 
 
-**Age-range:** *Jess will populate.*
+**Age-range:** 16 - 89 years
 
 
-**Administration:** *Jess will populate.*
+**Administration:** Pencil-and-paper or web-based
 
-**Completion Time:** *Jess will populate.*
+**Completion Time:** Standard and Alternate Forms: 30 minutes testing plus 30 minutes of delay. Short Form: 15 minutes testing plus 15 minutes of delay
 
-**Performance in Aging and Dementia Populations:** *Jess will populate.*
+**Performance in Aging and Dementia Populations:** See: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3347876/
