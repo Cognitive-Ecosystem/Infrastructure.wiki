@@ -31,10 +31,11 @@
  * **Daily Functioning Questionnaires**
 
 ##### Novel Approaches
- * [**Smart Technology**](https://github.com/Cognitive-Ecosystem/Infrastructure/wiki/Smart-Technology)
-  - PEAK
+ * **Smart Technology**
+  - Cognivue 
   - Lumosity 
-  - etc.
+  - PEAK
+  - ...
 
 #### Applications
  * **Academia**
